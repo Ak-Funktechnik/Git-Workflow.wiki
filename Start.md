@@ -10,4 +10,4 @@ Jedes Projekt bildet dabei ein Repository. Repositories, die in der Cloud liegen
 
 Falls es für dein Projekt noch kein Repository gibt, geht es hier weiter: [Neues Projekt](https://github.com/Ak-Funktechnik/Git-Workflow/wiki/Projekt-erstellen)
 
-Falls du an einem bestehenden Projekt mitarbeiten möchtest, gibt es hier mehr infos: [text](url)
+Falls du an einem bestehenden Projekt mitarbeiten möchtest, gibt es hier mehr infos: [Bestehendes Projekt](https://github.com/Ak-Funktechnik/Git-Workflow/wiki/Arbeiten-im-Team-an-bestehenden-Projekten)
