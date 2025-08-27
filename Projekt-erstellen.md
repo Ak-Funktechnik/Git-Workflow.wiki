@@ -10,6 +10,7 @@
 * Änderungen committen
 
 ## Dateien im lokalen Verzeichnis über die Befehlszeile verwalten (empfohlen)
+### Lokales Verzeichnis anlegen
 
 * git-bash öffnen
 * _git clone_ kopiert das komplette Verzeichnis für die lokale Bearbeitung
