@@ -4,7 +4,8 @@ Wie im Punkt Projekt anlegen schon erwähnt, wird das Remote Repository ins loka
 
 ```
 git clone 
-git remote add origin (optional) 
+git remote -v zeigt an, ob die Remote-Verbindung zu GitHub richtig eingerichtet ist
+git remote add origin (optional) falls die Remote-Verbindung nicht richtig ist 
 git fetch origin
 git pull oder git reset --hard origin/main
 ```
