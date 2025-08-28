@@ -19,6 +19,7 @@ Dazu wird zunächst der main-Branch ausgecheckt und dann auf dieser Grundlage ei
 git checkout main
 git checkout -b new-feature
 ```
+> Für eine bessere Lesbarkeit der Branches könnte man die Feature-Branches wie folgt benennen: Initialien_Beschreibung, z.B. mf_neuesFeature
 
 ## Am Projekt arbeiten
 
