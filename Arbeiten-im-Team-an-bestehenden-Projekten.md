@@ -7,7 +7,7 @@ git clone
 git remote -v zeigt an, ob die Remote-Verbindung zu GitHub richtig eingerichtet ist
 git remote add origin (optional) falls die Remote-Verbindung nicht richtig ist 
 git fetch origin
-git pull oder git reset --hard origin/main
+git pull origin main oder git reset --hard origin/main
 ```
 
 ## Einen eigenen feature-branch erstellen
